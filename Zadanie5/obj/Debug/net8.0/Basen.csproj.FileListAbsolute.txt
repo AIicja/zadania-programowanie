@@ -1,0 +1,15 @@
+C:\Users\barto\Desktop\Osoba_A_Basen\bin\Debug\net8.0\Basen.exe
+C:\Users\barto\Desktop\Osoba_A_Basen\bin\Debug\net8.0\Basen.deps.json
+C:\Users\barto\Desktop\Osoba_A_Basen\bin\Debug\net8.0\Basen.runtimeconfig.json
+C:\Users\barto\Desktop\Osoba_A_Basen\bin\Debug\net8.0\Basen.dll
+C:\Users\barto\Desktop\Osoba_A_Basen\bin\Debug\net8.0\Basen.pdb
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.AssemblyInfoInputs.cache
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.AssemblyInfo.cs
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.csproj.CoreCompileInputs.cache
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.dll
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\refint\Basen.dll
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.pdb
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.genruntimeconfig.cache
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\ref\Basen.dll
+C:\Users\barto\Desktop\Osoba_A_Basen\obj\Debug\net8.0\Basen.csproj.Up2Date
